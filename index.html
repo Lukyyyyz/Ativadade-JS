@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Atividade JS - Máscara</title>
+</head>
+
+<body>
+    <div class="caixa">
+        <p class="f">Formulario</p>
+        <input type="text" placeholder="Nome" class="b" oninput="" maxlength="100">
+        <input type="text" placeholder="Endereço" class="b" oninput="" maxlength="200">
+        <input type="text" id="cep"  placeholder="CEP" class="b" oninput="mascara_cep()" maxlength="10">
+        <input type="text" id="cpf" placeholder="CPF" class="b" oninput="mascara_cpf()" maxlength="14">
+        <input type="text" id="telefone" placeholder="Telefone" class="b" oninput="mascara_telefone()" maxlength="14">
+        <input type="text" id="cnpj" placeholder="CNPJ" class="b" oninput="mascara_cnpj()" maxlength="18">
+        <input type="text" id="cod" placeholder="Codigo" class="b" oninput="mascara_cod()" maxlength="20">
+    </div>
+    <a href="" id="send"> ENVIAR</a>
+        </div>
+</body>
+
+</html>
